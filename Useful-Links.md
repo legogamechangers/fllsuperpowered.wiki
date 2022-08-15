@@ -15,3 +15,5 @@
 [Northern California Regional Timelines](https://www.norcalfllc.org/season-timeline-2022/). 
 
 [First Lego League Table](https://www.firstinspires.org/sites/default/files/uploads/resource_library/fll/table-build.pdf)
+
+[Carnegie Mellon Robotics Spike Prime Course](https://www.cs2n.org/u/track_progress?id=539)
